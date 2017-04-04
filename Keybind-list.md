@@ -1,0 +1,26 @@
+# List of Keybinds
+
+### Multimedia
+- Various multimedia functions 
+### Imgur
+- Capture Screen - Captures whole (default) screen and uploads to imgur.
+- Capture Window - Capture the currently active window and uploads to imgur.
+- Capture Rectangle - Capture a user defined area and uploads to imgur.
+### Built-in
+- Run Clipboard - Run the link or file path in clipboard. If that fails, the clipboard contents is Googled.
+- Upload Clipboard Text - Upload clipboard contents to Pastebin. Requires setting your Pastebin API key.
+- Open Games Tab - Opens the main window on the Games tab.
+- Open Imgur Tab - Opens the main window on the Imgur tab.
+- Open Keybinds Tab - Opens the main window on the Keybinds tab.
+### Mouse Function
+- Various self-explanatory mouse functions.
+### Send Text
+- Inputted text is sent.
+### Rebind key
+- Rebind one key to another.
+### Launch File/Program
+- Selected file is launched.
+### Launch Website
+- Inputted website link is launched.
+### Launch Application
+- List of various Windows applications that can be launched.
