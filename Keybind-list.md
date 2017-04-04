@@ -1,4 +1,6 @@
-# List of Keybinds
+Below is a list of keybinds.
+
+If you have an idea for more functionality to be added here, please [[contact me|Contact]]
 
 ### Multimedia
 - Various multimedia functions 
