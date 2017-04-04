@@ -46,34 +46,9 @@ User can select maximum amount of images/gifs to be displayed in the settings.
 
 System global keybinds can be created and deleted here.
 
-Full keybind list:
+[[A full list of keybinds can be found here|Keybind list]]
 
-### Multimedia
-- Various multimedia functions 
-### Imgur
-- Capture Screen - Captures whole (default) screen and uploads to imgur.
-- Capture Window - Capture the currently active window and uploads to imgur.
-- Capture Rectangle - Capture a user defined area and uploads to imgur.
-### Built-in
-- Run Clipboard - Run the link or file path in clipboard. If that fails, the clipboard contents is Googled.
-- Upload Clipboard Text - Upload clipboard contents to Pastebin. Requires setting your Pastebin API key.
-- Open Games Tab - Opens the main window on the Games tab.
-- Open Imgur Tab - Opens the main window on the Imgur tab.
-- Open Keybinds Tab - Opens the main window on the Keybinds tab.
-### Mouse Function
-- Various self-explanatory mouse functions.
-### Send Text
-- Inputted text is sent.
-### Rebind key
-- Rebind one key to another.
-### Launch File/Program
-- Selected file is launched.
-### Launch Website
-- Inputted website link is launched.
-### Launch Application
-- List of various Windows applications that can be launched.
-
-If you have a recommendation for functionality to be added here, please contact me.
+If you have a recommendation for functionality to be added here, please [[contact me.|Contact]]
 
 ## Settings
 
