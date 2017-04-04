@@ -45,10 +45,10 @@ User can select maximum amount of images/gifs to be displayed in the settings.
 
 System global keybinds can be created and deleted here.
 
-### [[A full list of keybinds can be found here|Keybind list]]
+### [[A full list of keybinds can be found here.|Keybind list]]
 
 If you have a recommendation for functionality to be added here, please [[contact me.|Contact]]
 
 ## Settings
 
-[[Explanation of all settings can be found here.|Settings]]
+### [[Explanation of all settings can be found here.|Settings]]
