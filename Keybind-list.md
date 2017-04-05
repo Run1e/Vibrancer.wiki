@@ -1,6 +1,9 @@
-Below is a list of keybinds.
+If you have an idea for more functionality to be added here, contact me!
 
-If you have an idea for more functionality to be added here, please [[contact me|Contact]]
+Email: runar-borge@hotmail.com  
+Or talk to me instantly at our [Discord!](https://discord.gg/0eAZhRs7dgWmObae)
+
+Below is a list of keybinds.
 
 ### Multimedia
 - Various multimedia functions 
