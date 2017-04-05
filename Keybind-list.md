@@ -13,7 +13,7 @@ Below is a list of keybinds.
 - Capture Rectangle - Capture a user defined area and uploads to imgur.
 ### Built-in
 - Run Clipboard - Run the link or file path in clipboard. If that fails, the clipboard contents is Googled.
-- Upload Clipboard Text - Upload clipboard contents to Pastebin. Requires setting your Pastebin API key.
+- Upload Clipboard Text - Upload clipboard contents to Pastebin. Requires setting your Pastebin API key. Worth noting free pastebin accounts have a 25 pastes a day limit.
 - Open Games Tab - Opens the main window on the Games tab.
 - Open Imgur Tab - Opens the main window on the Imgur tab.
 - Open Keybinds Tab - Opens the main window on the Keybinds tab.
