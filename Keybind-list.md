@@ -1,7 +1,7 @@
 If you have an idea for more functionality to be added here, contact me!
 
 Email: runar-borge@hotmail.com  
-Or talk to me instantly at our [Discord!](https://discord.gg/0eAZhRs7dgWmObae)
+Or talk to me instantly at the [AHK Discord!](https://discord.gg/0eAZhRs7dgWmObae)
 
 Below is a list of keybinds.
 
