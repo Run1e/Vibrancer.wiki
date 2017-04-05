@@ -1,7 +1,7 @@
-For any questions, please come on contact with me:
+For any questions, you can contact me here:
 
 Email: runar-borge@hotmail.com  
-Or talk to me instantly at our [Discord!](https://discord.gg/0eAZhRs7dgWmObae)
+Talk to me instantly at our [Discord!](https://discord.gg/0eAZhRs7dgWmObae)
 
 ## In-built Keybinds
 
