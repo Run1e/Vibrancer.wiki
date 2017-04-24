@@ -24,7 +24,8 @@ Select a game to edit game rules:
 
 These settings will be applied when the game/program is active.
 
-You can also change what screen you want the vibrancy changes applied to. Defaults to main screen.  
+You can also change what screen you want the vibrancy changes applied to. Defaults to main screen.
+To select multiple screens, hold CTRL or SHIFT while selecting screens.
 If only one screen is detected, this setting will be grayed out.
 
 ## Imgur
@@ -36,9 +37,7 @@ Displays uploaded images and screencaps.
 Multiple images can be selected. Images/gifs can be dropped onto the window to upload them.
 
 Usage:
-- Double click an image to copy the imgur link(s) to that image.
-- Click "Open in Browser" to open the imgur link(s) in your browser.
-- Click "Delete" (or press delete) to delete selected image(s) from imgur.
+- Double click an image to copy the imgur link(s) to the selected image(s).
 - When uploading, queue can be paused. When paused, the queue can be cleared (aborted).
 
 User can select maximum amount of images/gifs to be displayed in the settings.
