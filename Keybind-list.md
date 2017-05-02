@@ -19,7 +19,7 @@ Below is a list of keybinds.
 - Open Imgur Tab - Opens the main window on the Imgur tab.
 - Open Keybinds Tab - Opens the main window on the Keybinds tab.
 ### Spotify
-- Various multimedia controls which are context specific to Spotify.
+- Various multimedia functions which are context specific to Spotify.
 ### Mouse Function
 - Various self-explanatory mouse functions.
 ### Send Text
