@@ -8,6 +8,8 @@ Plugins can do two things:
 - Access objects in PP
 - Be alerted when an event happens in PP
 
+Take a look at the [default plugins](https://github.com/Run1e/PowerPlay/tree/master/plugins) in the repo to get a basic understanding of how plugins work in addition to the following wiki.
+
 To have your plugin appear in the Plugin manager and have includes work properly, put it in the plugins folder.
 
 ## Connecting
