@@ -1,5 +1,5 @@
 ### Creating plugins
-_Note: the syntax might (probably will) change before v1.0 so if your plugin break out of the blue, either come here and reference or contact me and I'll happily take a look at your plugin._
+_Note: the syntax might (probably will) change before v1.0 so if your plugin breaks out of the blue, either come here and reference or contact me and I'll happily take a look at your plugin._
 
 
 Plugins can connect to PP using the [Component Object Model](https://en.wikipedia.org/wiki/Component_Object_Model).
@@ -8,7 +8,7 @@ Plugins can do two things:
 - Access objects in PP
 - Be alerted when an event happens in PP
 
-To have a plugin appear in the Plugin GUI in PP, put your plugin ahk file into the plugins folder.
+To have your plugin appear in the Plugin manager and have includes work properly, put it in the plugins folder.
 
 ## Connecting
 
@@ -31,7 +31,7 @@ would call the function 'Exit' in the plugin script when PP closes.
 
 ## Finished()
 This method *should* be called at the end of the autoexec section of your plugin.
-It tells PP "I'm finished, you can launch the next plugin now". If you don't, PP will launch the next plugin in 800ms.
+It tells PP "I'm finished, you can launch the next plugin now". If you don't, PP will launch the next plugin in 800ms anyways to prevent softlocking.
 
 This also means your plugin has a maximum of 800ms to finish their autoexec before the next plugin will also start doing it's changes (if any) to PP.
 
@@ -71,11 +71,11 @@ Power.Call("CheckForUpdates")
 ```
 
 ## TrayAdd(ItemName [, FunctionReference, Icon])
-Easily add an item to the tray menu of PP.
+Easily add an item to the tray menu of PP without having to interact with the Tray object.
 
 FunctionReference is what should be called when the menu item is clicked. This can be a function/boundfunc from the plugin or PP, doesn't matter.
 
-The tray items/menus are added in order. The first plugin to add an item will have its item(s) on the top, and the second plugin will have its item(s) under the item(s) of the first plugin. This is one of the reasons controlling load order of plugins is useful.
+The tray items/menus are added in order. The first plugin to add an item will have its item(s) on the top, and the second plugin will have its item(s) under the item(s) of the first plugin. This is one of the reasons controlling load order of plugins is useful since at least I use this method in my default plugins.
 
 ___
 
