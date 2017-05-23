@@ -132,4 +132,4 @@ MyUploadFunc(File) {
 	; etcetcetc
 }
 ```
-In the above example, PP would never upload the image, but the plugin would get the message that the user tried to.
+In the above example, PP would never upload the image, but the plugin would get the message that the user tried to, and which file.
